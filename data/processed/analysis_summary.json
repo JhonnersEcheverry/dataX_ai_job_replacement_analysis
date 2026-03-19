@@ -1,0 +1,475 @@
+{
+  "dataset_name": "ai_job_replacement_2020_2026_v2.csv",
+  "theme": "Patrones simulados sobre como la IA reconfigura riesgo de automatizacion, salarios y urgencia de reskilling entre 2020 y 2026.",
+  "quality": {
+    "rows": 15000,
+    "columns": 20,
+    "missing_values": {
+      "job_id": 0,
+      "job_role": 0,
+      "industry": 0,
+      "country": 0,
+      "year": 0,
+      "automation_risk_percent": 0,
+      "ai_replacement_score": 0,
+      "skill_gap_index": 0,
+      "salary_before_usd": 0,
+      "salary_after_usd": 0,
+      "salary_change_percent": 0,
+      "skill_demand_growth_percent": 0,
+      "remote_feasibility_score": 0,
+      "ai_adoption_level": 0,
+      "education_requirement_level": 0,
+      "automation_risk_category": 0,
+      "skill_transition_pressure": 0,
+      "wage_volatility_index": 0,
+      "reskilling_urgency_score": 0,
+      "ai_disruption_intensity": 0
+    },
+    "duplicates": 0,
+    "salary_change_corrections": 3,
+    "risk_category_corrections": 0,
+    "outlier_counts": {
+      "job_id": 0,
+      "year": 0,
+      "automation_risk_percent": 0,
+      "ai_replacement_score": 0,
+      "skill_gap_index": 0,
+      "salary_before_usd": 0,
+      "salary_after_usd": 0,
+      "salary_change_percent": 114,
+      "skill_demand_growth_percent": 116,
+      "remote_feasibility_score": 0,
+      "ai_adoption_level": 0,
+      "education_requirement_level": 0,
+      "skill_transition_pressure": 0,
+      "wage_volatility_index": 244,
+      "reskilling_urgency_score": 2,
+      "ai_disruption_intensity": 163
+    }
+  },
+  "numeric_summary": {
+    "job_id": {
+      "count": 15000.0,
+      "mean": 7499.5,
+      "std": 4330.27,
+      "min": 0.0,
+      "25%": 3749.75,
+      "50%": 7499.5,
+      "75%": 11249.25,
+      "max": 14999.0
+    },
+    "year": {
+      "count": 15000.0,
+      "mean": 2023.0,
+      "std": 2.0,
+      "min": 2020.0,
+      "25%": 2021.0,
+      "50%": 2023.0,
+      "75%": 2025.0,
+      "max": 2026.0
+    },
+    "automation_risk_percent": {
+      "count": 15000.0,
+      "mean": 46.18,
+      "std": 21.66,
+      "min": 5.0,
+      "25%": 28.79,
+      "50%": 46.24,
+      "75%": 63.6,
+      "max": 94.98
+    },
+    "ai_replacement_score": {
+      "count": 15000.0,
+      "mean": 46.16,
+      "std": 22.35,
+      "min": 4.01,
+      "25%": 28.36,
+      "50%": 45.68,
+      "75%": 62.71,
+      "max": 113.07
+    },
+    "skill_gap_index": {
+      "count": 15000.0,
+      "mean": 50.0,
+      "std": 28.81,
+      "min": 0.0,
+      "25%": 25.17,
+      "50%": 49.93,
+      "75%": 75.03,
+      "max": 99.98
+    },
+    "salary_before_usd": {
+      "count": 15000.0,
+      "mean": 89771.38,
+      "std": 34522.13,
+      "min": 30003.69,
+      "25%": 60127.23,
+      "50%": 89533.05,
+      "75%": 119823.84,
+      "max": 149984.06
+    },
+    "salary_after_usd": {
+      "count": 15000.0,
+      "mean": 89870.63,
+      "std": 35897.59,
+      "min": 19022.67,
+      "25%": 59223.46,
+      "50%": 88787.33,
+      "75%": 118432.97,
+      "max": 191961.21
+    },
+    "salary_change_percent": {
+      "count": 15000.0,
+      "mean": 0.11,
+      "std": 10.03,
+      "min": -38.37,
+      "25%": -6.64,
+      "50%": 0.15,
+      "75%": 6.69,
+      "max": 36.92
+    },
+    "skill_demand_growth_percent": {
+      "count": 15000.0,
+      "mean": 5.02,
+      "std": 9.96,
+      "min": -31.88,
+      "25%": -1.66,
+      "50%": 4.96,
+      "75%": 11.73,
+      "max": 49.79
+    },
+    "remote_feasibility_score": {
+      "count": 15000.0,
+      "mean": 54.9,
+      "std": 25.86,
+      "min": 10.01,
+      "25%": 32.52,
+      "50%": 54.78,
+      "75%": 77.4,
+      "max": 99.99
+    },
+    "ai_adoption_level": {
+      "count": 15000.0,
+      "mean": 49.8,
+      "std": 28.86,
+      "min": 0.01,
+      "25%": 24.71,
+      "50%": 49.44,
+      "75%": 74.8,
+      "max": 99.98
+    },
+    "education_requirement_level": {
+      "count": 15000.0,
+      "mean": 3.02,
+      "std": 1.41,
+      "min": 1.0,
+      "25%": 2.0,
+      "50%": 3.0,
+      "75%": 4.0,
+      "max": 5.0
+    },
+    "skill_transition_pressure": {
+      "count": 15000.0,
+      "mean": 48.09,
+      "std": 18.11,
+      "min": 2.98,
+      "25%": 34.9,
+      "50%": 48.16,
+      "75%": 61.3,
+      "max": 96.34
+    },
+    "wage_volatility_index": {
+      "count": 15000.0,
+      "mean": 7.99,
+      "std": 6.07,
+      "min": 0.0,
+      "25%": 3.21,
+      "50%": 6.66,
+      "75%": 11.55,
+      "max": 38.37
+    },
+    "reskilling_urgency_score": {
+      "count": 15000.0,
+      "mean": 35.87,
+      "std": 12.42,
+      "min": 2.46,
+      "25%": 26.98,
+      "50%": 35.87,
+      "75%": 44.7,
+      "max": 71.58
+    },
+    "ai_disruption_intensity": {
+      "count": 15000.0,
+      "mean": 23.01,
+      "std": 18.24,
+      "min": 0.0,
+      "25%": 8.23,
+      "50%": 18.64,
+      "75%": 34.09,
+      "max": 93.35
+    }
+  },
+  "top_roles_by_risk": [
+    {
+      "job_role": "Truck Driver",
+      "automation_risk_percent": 60.74089512358049
+    },
+    {
+      "job_role": "Customer Support Rep",
+      "automation_risk_percent": 59.85105158730158
+    },
+    {
+      "job_role": "Marketing Specialist",
+      "automation_risk_percent": 45.43871050934881
+    },
+    {
+      "job_role": "Mechanical Engineer",
+      "automation_risk_percent": 45.39790301441678
+    },
+    {
+      "job_role": "Teacher",
+      "automation_risk_percent": 45.13789677419355
+    }
+  ],
+  "top_roles_by_urgency": [
+    {
+      "job_role": "Truck Driver",
+      "reskilling_urgency_score": 41.81
+    },
+    {
+      "job_role": "Customer Support Rep",
+      "reskilling_urgency_score": 41.6
+    },
+    {
+      "job_role": "Teacher",
+      "reskilling_urgency_score": 35.72
+    },
+    {
+      "job_role": "Mechanical Engineer",
+      "reskilling_urgency_score": 35.67
+    },
+    {
+      "job_role": "Marketing Specialist",
+      "reskilling_urgency_score": 35.66
+    }
+  ],
+  "countries_by_urgency": [
+    {
+      "country": "India",
+      "reskilling_urgency_score": 36.01
+    },
+    {
+      "country": "USA",
+      "reskilling_urgency_score": 35.96
+    },
+    {
+      "country": "Australia",
+      "reskilling_urgency_score": 35.94
+    },
+    {
+      "country": "Japan",
+      "reskilling_urgency_score": 35.93
+    },
+    {
+      "country": "Germany",
+      "reskilling_urgency_score": 35.9
+    },
+    {
+      "country": "Singapore",
+      "reskilling_urgency_score": 35.88
+    },
+    {
+      "country": "UK",
+      "reskilling_urgency_score": 35.86
+    },
+    {
+      "country": "Canada",
+      "reskilling_urgency_score": 35.73
+    },
+    {
+      "country": "Brazil",
+      "reskilling_urgency_score": 35.59
+    }
+  ],
+  "industries_by_wage_volatility": [
+    {
+      "industry": "Finance",
+      "wage_volatility_index": 8.2
+    },
+    {
+      "industry": "Manufacturing",
+      "wage_volatility_index": 8.1
+    },
+    {
+      "industry": "Energy",
+      "wage_volatility_index": 8.07
+    },
+    {
+      "industry": "Education",
+      "wage_volatility_index": 8.06
+    },
+    {
+      "industry": "Transportation",
+      "wage_volatility_index": 7.97
+    },
+    {
+      "industry": "Technology",
+      "wage_volatility_index": 7.91
+    },
+    {
+      "industry": "Healthcare",
+      "wage_volatility_index": 7.83
+    },
+    {
+      "industry": "Retail",
+      "wage_volatility_index": 7.76
+    }
+  ],
+  "industries_by_disruption": [
+    {
+      "industry": "Energy",
+      "ai_disruption_intensity": 23.65
+    },
+    {
+      "industry": "Manufacturing",
+      "ai_disruption_intensity": 23.61
+    },
+    {
+      "industry": "Finance",
+      "ai_disruption_intensity": 23.54
+    },
+    {
+      "industry": "Transportation",
+      "ai_disruption_intensity": 23.18
+    },
+    {
+      "industry": "Retail",
+      "ai_disruption_intensity": 22.88
+    },
+    {
+      "industry": "Healthcare",
+      "ai_disruption_intensity": 22.55
+    },
+    {
+      "industry": "Education",
+      "ai_disruption_intensity": 22.35
+    },
+    {
+      "industry": "Technology",
+      "ai_disruption_intensity": 22.28
+    }
+  ],
+  "yearly_summary": [
+    {
+      "year": 2020,
+      "ai_adoption_level": 49.77,
+      "ai_disruption_intensity": 23.14,
+      "reskilling_urgency_score": 36.01
+    },
+    {
+      "year": 2021,
+      "ai_adoption_level": 49.95,
+      "ai_disruption_intensity": 23.2,
+      "reskilling_urgency_score": 35.76
+    },
+    {
+      "year": 2022,
+      "ai_adoption_level": 49.55,
+      "ai_disruption_intensity": 22.9,
+      "reskilling_urgency_score": 35.99
+    },
+    {
+      "year": 2023,
+      "ai_adoption_level": 50.33,
+      "ai_disruption_intensity": 23.44,
+      "reskilling_urgency_score": 36.11
+    },
+    {
+      "year": 2024,
+      "ai_adoption_level": 49.75,
+      "ai_disruption_intensity": 22.6,
+      "reskilling_urgency_score": 35.36
+    },
+    {
+      "year": 2025,
+      "ai_adoption_level": 49.46,
+      "ai_disruption_intensity": 22.47,
+      "reskilling_urgency_score": 35.61
+    },
+    {
+      "year": 2026,
+      "ai_adoption_level": 49.78,
+      "ai_disruption_intensity": 23.29,
+      "reskilling_urgency_score": 36.22
+    }
+  ],
+  "risk_category_summary": [
+    {
+      "automation_risk_category": "High",
+      "automation_risk_percent": 72.11,
+      "salary_change_percent": 0.08,
+      "wage_volatility_index": 7.95,
+      "reskilling_urgency_score": 46.31
+    },
+    {
+      "automation_risk_category": "Low",
+      "automation_risk_percent": 18.91,
+      "salary_change_percent": 0.22,
+      "wage_volatility_index": 8.03,
+      "reskilling_urgency_score": 24.81
+    },
+    {
+      "automation_risk_category": "Medium",
+      "automation_risk_percent": 45.18,
+      "salary_change_percent": 0.07,
+      "wage_volatility_index": 7.99,
+      "reskilling_urgency_score": 35.52
+    }
+  ],
+  "urgency_correlations": {
+    "reskilling_urgency_score": 1.0,
+    "skill_transition_pressure": 0.979,
+    "automation_risk_percent": 0.704,
+    "skill_gap_index": 0.702,
+    "ai_replacement_score": 0.678,
+    "ai_disruption_intensity": 0.414,
+    "wage_volatility_index": 0.138,
+    "remote_feasibility_score": 0.004,
+    "ai_adoption_level": 0.003,
+    "salary_before_usd": 0.002,
+    "salary_after_usd": 0.002,
+    "year": -0.002,
+    "salary_change_percent": -0.002,
+    "education_requirement_level": -0.005,
+    "skill_demand_growth_percent": -0.008,
+    "job_id": -0.014
+  },
+  "key_correlations": {
+    "adoption_vs_disruption": 0.732,
+    "adoption_vs_urgency": 0.003,
+    "skill_gap_vs_urgency": 0.702
+  },
+  "model_metrics": {
+    "target": "reskilling_urgency_score",
+    "features": [
+      "year",
+      "ai_adoption_level",
+      "remote_feasibility_score",
+      "education_requirement_level",
+      "skill_demand_growth_percent",
+      "skill_gap_index"
+    ],
+    "mae": 7.482,
+    "rmse": 8.872,
+    "r2": 0.491
+  },
+  "model_coefficients": {
+    "skill_gap_index": 8.71,
+    "skill_demand_growth_percent": -0.14,
+    "education_requirement_level": 0.09,
+    "remote_feasibility_score": 0.056,
+    "year": 0.019,
+    "ai_adoption_level": 0.006
+  }
+}

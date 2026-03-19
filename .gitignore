@@ -1,0 +1,3 @@
+.venv
+.jupyter_local
+__pycache__
